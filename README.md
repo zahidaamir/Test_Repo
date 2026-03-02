@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Coding Challenge
 
 This Code assessment represents a coding challenge for Data Engineering roles.
@@ -90,3 +91,6 @@ We will review your work.
 
 # Happy Coding!!
 
+=======
+# Assignment_dep_test
+>>>>>>> 7d1fd3fdf5c43020e0f8bdd3038335bc9f9630ef
